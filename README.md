@@ -1,4 +1,4 @@
-# Secure Drone Communication System: Technical Report
+# Secure Drone Communication System
 
 ## 1. System Design
 The objective of this system is to establish a secure, authenticated, and resilient communication channel between a Drone (Client) and a Ground Control Station (Server). The architecture is designed to fulfill the core pillars of the CIA Triad (Confidentiality, Integrity, and Availability) using the following cryptographic primitives:
